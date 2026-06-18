@@ -110,7 +110,7 @@ line-length = 100
 target-version = "py313"
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "N", "W", "UP", "B", "SIM", "TC"]
+select = ["BLE001", "E", "F", "I", "N", "S110", "W", "UP", "B", "SIM", "TC"]
 extend-select = ["PLR0913", "FBT001", "FBT002", "FBT003"]
 ignore = [
   "SIM102",  # nested if - often more readable than combined condition
