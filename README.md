@@ -1,5 +1,7 @@
 # shipcheck
 
+> This project is no longer maintained. The repository is archived and read-only.
+
 Embedded Linux compliance auditor for the EU Cyber Resilience Act (CRA).
 Reads what your Yocto build emits — SBOMs, CVE scan output, signing
 artefacts, license manifests — and reports whether the image is ready
